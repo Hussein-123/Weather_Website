@@ -27,7 +27,7 @@ let hourlyForecast = document.getElementById("hourlyForecast");
 // Function get API data
 async function getWeatherData(cityName) {
   let weatherDataResponse = await fetch(
-    `https://api.weatherapi.com/v1/forecast.json?key=12a6f66c26654840ba5215148240910&q=${cityName}&days=3`
+    `https://api.weatherapi.com/v1/forecast.json?key=4d3d67b8a8e04f229a5103813251611&q=${cityName}&days=3`
   );
   let weatherData = await weatherDataResponse.json();
   return weatherData;
@@ -275,7 +275,7 @@ async function getCity() {
   } catch (error) {
     console.error("Failed to get city from IP:", error);
     // Fallback to a default city if IP detection fails
-    startWeb("Ismailia");
+    startWeb("Cairo");
   }
 }
 
